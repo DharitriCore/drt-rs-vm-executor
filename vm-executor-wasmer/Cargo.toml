@@ -23,15 +23,15 @@ categories = ["cryptography::cryptocurrencies"]
 version = "0.5.1"
 
 [dependencies]
-wasmer = { git = "https://github.com/ShanmugavardhanK/wasmer", rev = "17baf4776d3f484704abfa05205c226a30cf33ca", default-features = false, features = [
+wasmer = { git = "https://github.com/DharitriCore/wasmer", rev = "17baf4776d3f484704abfa05205c226a30cf33ca", default-features = false, features = [
     "singlepass",
     "sys",
     "universal",
     "wat",
 ] }
 
-wasmer-vm = { git = "https://github.com/ShanmugavardhanK/wasmer", rev = "17baf4776d3f484704abfa05205c226a30cf33ca" }
-wasmer-types = { git = "https://github.com/ShanmugavardhanK/wasmer", rev = "17baf4776d3f484704abfa05205c226a30cf33ca" }
+wasmer-vm = { git = "https://github.com/DharitriCore/wasmer", rev = "17baf4776d3f484704abfa05205c226a30cf33ca" }
+wasmer-types = { git = "https://github.com/DharitriCore/wasmer", rev = "17baf4776d3f484704abfa05205c226a30cf33ca" }
 
 log = "0.4"
 loupe = "0.1.3"
